@@ -56,7 +56,7 @@ At this stage, adult teeth and jaw development can be evaluated early. Detecting
 
 However, orthodontic care is not limited to children and teenagers.
 
-### ## Orthodontic Treatment for Adults
+### Orthodontic Treatment for Adults
 
 Adult orthodontics has grown significantly in recent years. Thanks to modern options like ceramic braces and clear aligners, many adults now seek treatment without worrying about noticeable metal braces.
 
