@@ -1,4 +1,4 @@
-For many people, visiting the dentist can bring feelings of nervousness or stress. The unfamiliar sounds, clinical environment, or memories of past experiences may make a routine appointment feel overwhelming. However, dental anxiety is common, and there are practical ways to feel more relaxed before and during your visit. Choosing a trusted dental clinic near me can also make a significant difference, as a supportive dental team can help create a comfortable and reassuring experience from the moment you walk through the door. Regular dental visits are an important part of maintaining long-term oral health. Avoiding appointments due to fear can allow minor concerns to develop into more complex problems. With the right preparation, communication, and mindset, you can approach dental care with greater confidence.
+For many people, visiting the dentist can bring feelings of nervousness or stress. The unfamiliar sounds, clinical environment, or memories of past experiences may make a routine appointment feel overwhelming. However, dental anxiety is common, and there are practical ways to feel more relaxed before and during your visit. Choosing a trusted [dental clinic near me](https://g.page/your-healthy-smile-dentists?share) can also make a significant difference, as a supportive dental team can help create a comfortable and reassuring experience from the moment you walk through the door. Regular dental visits are an important part of maintaining long-term oral health. Avoiding appointments due to fear can allow minor concerns to develop into more complex problems. With the right preparation, communication, and mindset, you can approach dental care with greater confidence.
 
 ## Understand Where Your Dental Anxiety Comes From
 
@@ -70,7 +70,7 @@ Preventive care may include:
 * Monitoring changes in your oral health
 * Personalised recommendations for maintaining healthy teeth
 
-Making preventive dentistry part of your routine can help you feel more confident because regular visits become familiar rather than something you only consider when there is a problem.
+Making [preventive dentistry](https://yourhealthysmile.com.au/preventive-dentistry/) part of your routine can help you feel more confident because regular visits become familiar rather than something you only consider when there is a problem.
 
 ## Communicate During Your Dental Appointment
 
