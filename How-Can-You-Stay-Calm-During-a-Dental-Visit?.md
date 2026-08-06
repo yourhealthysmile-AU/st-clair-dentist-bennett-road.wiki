@@ -106,7 +106,9 @@ Dental visits do not need to be stressful experiences. By understanding your con
 **Your Healthy Smile Dentists**
 
 154 Bennett Rd,
+
 St Clair, NSW 2759, Australia
+
 +61296706991
 
-[yhs-gmb-ss.png](https://postimg.cc/Cd8VQHLr)
+![dental clinic near me](https://i.postimg.cc/WpWbt5RV/yhs-gmb-ss.png)
